@@ -1,0 +1,28 @@
+{
+  "id": "nodejs/what-is-nodejs",
+  "title": "What is Node.js?",
+  "description": "Node.js is JavaScript running on the server (not just in the browser). It allows you to build full-stack applications with JavaScript.",
+  "source": "@site/docs/nodejs/what-is-nodejs.md",
+  "sourceDirName": "nodejs",
+  "slug": "/nodejs/what-is-nodejs",
+  "permalink": "/nodejs/what-is-nodejs",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/nodejs/what-is-nodejs.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "What is Node.js?"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "APIs & HTTP Fundamentals",
+    "permalink": "/foundations/apis-and-http"
+  },
+  "next": {
+    "title": "Setting Up Node.js",
+    "permalink": "/nodejs/setting-up-nodejs"
+  }
+}

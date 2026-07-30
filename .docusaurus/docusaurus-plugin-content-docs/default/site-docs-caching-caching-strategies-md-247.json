@@ -1,0 +1,28 @@
+{
+  "id": "caching/caching-strategies",
+  "title": "Caching Strategies",
+  "description": "Dramatically improve performance by caching frequently accessed data.",
+  "source": "@site/docs/caching/caching-strategies.md",
+  "sourceDirName": "caching",
+  "slug": "/caching/caching-strategies",
+  "permalink": "/caching/caching-strategies",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/caching/caching-strategies.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Caching Strategies"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Background Jobs & Message Queues",
+    "permalink": "/queues/background-jobs"
+  },
+  "next": {
+    "title": "Monitoring & Logging",
+    "permalink": "/monitoring/logging-monitoring"
+  }
+}

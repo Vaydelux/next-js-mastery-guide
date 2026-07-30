@@ -1,0 +1,28 @@
+{
+  "id": "api-design/rest-api",
+  "title": "REST API Design",
+  "description": "Design clean, scalable APIs.",
+  "source": "@site/docs/api-design/rest-api.md",
+  "sourceDirName": "api-design",
+  "slug": "/api-design/rest-api",
+  "permalink": "/api-design/rest-api",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/api-design/rest-api.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "REST API Design"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Security Best Practices",
+    "permalink": "/security/security-guide"
+  },
+  "next": {
+    "title": "File Upload & Image Handling",
+    "permalink": "/file-uploads/image-uploads"
+  }
+}

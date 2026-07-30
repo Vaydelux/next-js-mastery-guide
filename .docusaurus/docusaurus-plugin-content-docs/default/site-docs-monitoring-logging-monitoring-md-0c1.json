@@ -1,0 +1,28 @@
+{
+  "id": "monitoring/logging-monitoring",
+  "title": "Monitoring & Logging",
+  "description": "Track application health and diagnose issues in production.",
+  "source": "@site/docs/monitoring/logging-monitoring.md",
+  "sourceDirName": "monitoring",
+  "slug": "/monitoring/logging-monitoring",
+  "permalink": "/monitoring/logging-monitoring",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/monitoring/logging-monitoring.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Monitoring & Logging"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Caching Strategies",
+    "permalink": "/caching/caching-strategies"
+  },
+  "next": {
+    "title": "Docker & Containerization",
+    "permalink": "/docker/containerization"
+  }
+}

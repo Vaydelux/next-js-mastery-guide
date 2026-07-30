@@ -1,0 +1,28 @@
+{
+  "id": "nodejs/node-server-basics",
+  "title": "Node Server Basics",
+  "description": "This is a comprehensive section of the Next.js Full-Stack Mastery documentation.",
+  "source": "@site/docs/nodejs/node-server-basics.md",
+  "sourceDirName": "nodejs",
+  "slug": "/nodejs/node-server-basics",
+  "permalink": "/nodejs/node-server-basics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/nodejs/node-server-basics.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Node Server Basics"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Working With Files",
+    "permalink": "/nodejs/working-with-files"
+  },
+  "next": {
+    "title": "Environment Variables",
+    "permalink": "/nodejs/environment-variables"
+  }
+}

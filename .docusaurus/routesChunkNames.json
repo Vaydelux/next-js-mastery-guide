@@ -1,0 +1,474 @@
+{
+  "/__docusaurus/debug-5ff": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/config-5ba": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/content-a2b": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    },
+    "__props": "__props---docusaurus-debug-content-3-c-0-be2"
+  },
+  "/__docusaurus/debug/globalData-c3c": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/metadata-156": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/registry-88c": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/routes-000": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/-2f2": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---aba-d70"
+    }
+  },
+  "/-5e2": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---22-d-307"
+  },
+  "/-d8b": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/advanced/api-best-practices-ee1": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---advanced-api-best-practices-3-de-597"
+  },
+  "/advanced/caching-strategies-9d6": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---advanced-caching-strategiese-8-c-e72"
+  },
+  "/advanced/deployment-guide-c83": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---advanced-deployment-guidee-58-d71"
+  },
+  "/advanced/middleware-and-auth-1b8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---advanced-middleware-and-auth-210-587"
+  },
+  "/advanced/pagination-filtering-515": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---advanced-pagination-filteringb-6-c-259"
+  },
+  "/advanced/security-practices-cf4": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---advanced-security-practices-24-f-23e"
+  },
+  "/analytics-flags/feature-flags-9b2": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---analytics-flags-feature-flags-8-d-3-55c"
+  },
+  "/analytics-flags/product-analytics-828": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---analytics-flags-product-analytics-97-e-a0d"
+  },
+  "/api-design/rest-api-c0d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---api-design-rest-api-6-af-064"
+  },
+  "/authentication/nextauth-d77": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---authentication-nextauth-17-b-d18"
+  },
+  "/blog-686": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---blogf-56-d6f"
+  },
+  "/blog-crud/create-operation-75b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---blog-crud-create-operation-86-d-54c"
+  },
+  "/blog-crud/database-design-445": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---blog-crud-database-design-243-89f"
+  },
+  "/blog-crud/delete-operation-70f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---blog-crud-delete-operationb-8-d-f15"
+  },
+  "/blog-crud/error-handling-841": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---blog-crud-error-handlingd-1-e-879"
+  },
+  "/blog-crud/folder-structure-e9a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---blog-crud-folder-structure-177-19d"
+  },
+  "/blog-crud/introduction-213": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---blog-crud-introductionbf-8-fa5"
+  },
+  "/blog-crud/project-setup-a93": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---blog-crud-project-setup-778-c93"
+  },
+  "/blog-crud/read-operation-efe": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---blog-crud-read-operationacf-8e4"
+  },
+  "/blog-crud/update-operation-093": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---blog-crud-update-operationf-7-d-f30"
+  },
+  "/blog-crud/validation-sanitization-bd2": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---blog-crud-validation-sanitization-850-0b6"
+  },
+  "/caching/caching-strategies-087": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---caching-caching-strategies-247-783"
+  },
+  "/capstone-saas/architecture-tenancy-89f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---capstone-saas-architecture-tenancycb-5-bcc"
+  },
+  "/capstone-saas/deploy-rate-limit-c1c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---capstone-saas-deploy-rate-limitf-4-b-a08"
+  },
+  "/capstone-saas/rls-implementation-a5f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---capstone-saas-rls-implementatione-38-2a7"
+  },
+  "/capstone-saas/subscription-gating-12a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---capstone-saas-subscription-gatinge-48-bc4"
+  },
+  "/ci-cd/github-actions-808": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ci-cd-github-actions-573-600"
+  },
+  "/database-advanced/migrations-2fb": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---database-advanced-migrations-829-732"
+  },
+  "/deployment/vercel-deployment-031": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---deployment-vercel-deployment-022-d07"
+  },
+  "/docker/containerization-56c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docker-containerization-15-d-a24"
+  },
+  "/email/email-notifications-7c5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---email-email-notifications-5-c-7-c9b"
+  },
+  "/error-handling/error-boundaries-de1": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---error-handling-error-boundaries-547-e15"
+  },
+  "/examples/blog-application-1c7": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---examples-blog-application-0-ae-479"
+  },
+  "/examples/product-catalog-ce2": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---examples-product-cataloge-71-c94"
+  },
+  "/examples/todo-application-69a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---examples-todo-application-717-721"
+  },
+  "/file-uploads/image-uploads-e1a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---file-uploads-image-uploads-003-d5d"
+  },
+  "/forms-validation/complex-forms-96f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---forms-validation-complex-forms-71-e-80c"
+  },
+  "/forms-validation/react-hook-form-server-actions-89b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---forms-validation-react-hook-form-server-actions-63-e-5cf"
+  },
+  "/forms-validation/schema-validation-e54": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---forms-validation-schema-validationca-0-9ef"
+  },
+  "/foundations/apis-and-http-10f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---foundations-apis-and-httpdac-0ab"
+  },
+  "/foundations/async-programming-ae0": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---foundations-async-programming-530-b0a"
+  },
+  "/foundations/html-css-basics-46b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---foundations-html-css-basics-263-642"
+  },
+  "/foundations/javascript-essentials-bd1": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---foundations-javascript-essentialsd-6-e-314"
+  },
+  "/getting-started-e0c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---getting-startedd-58-456"
+  },
+  "/i18n-accessibility/accessibility-67a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---i-18-n-accessibility-accessibility-651-353"
+  },
+  "/i18n-accessibility/internationalization-802": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---i-18-n-accessibility-internationalization-718-eb0"
+  },
+  "/i18n-accessibility/rtl-languages-f2b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---i-18-n-accessibility-rtl-languages-1-be-159"
+  },
+  "/mastery/backend-mastery/nodejs-advanced-072": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---mastery-backend-mastery-nodejs-advanced-39-c-342"
+  },
+  "/mastery/database-mastery/sql-advanced-7df": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---mastery-database-mastery-sql-advanced-530-9d3"
+  },
+  "/mastery/foundations-advanced/advanced-javascript-2af": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---mastery-foundations-advanced-advanced-javascript-105-978"
+  },
+  "/mastery/MASTERY_GUIDE-f5c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---mastery-mastery-guide-81-b-f05"
+  },
+  "/monitoring/logging-monitoring-955": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---monitoring-logging-monitoring-0-c-1-acc"
+  },
+  "/nextjs-basics-e8f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nextjs-basicsf-8-a-d99"
+  },
+  "/nextjs/app-router-intro-f71": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nextjs-app-router-intro-5-e-1-8a4"
+  },
+  "/nextjs/components-in-nextjs-f79": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nextjs-components-in-nextjs-8-f-5-c8b"
+  },
+  "/nextjs/file-based-routing-c36": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nextjs-file-based-routing-4-c-6-00c"
+  },
+  "/nextjs/pages-and-layouts-a4d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nextjs-pages-and-layouts-966-88f"
+  },
+  "/nextjs/server-client-components-c4e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nextjs-server-client-componentsee-2-935"
+  },
+  "/nextjs/styling-approaches-143": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nextjs-styling-approaches-9-f-3-da7"
+  },
+  "/nextjs/what-is-nextjs-d0a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nextjs-what-is-nextjsdbc-77b"
+  },
+  "/nodejs/environment-variables-7c3": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodejs-environment-variables-48-c-7f6"
+  },
+  "/nodejs/modules-and-exports-07b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodejs-modules-and-exports-52-e-cdc"
+  },
+  "/nodejs/node-server-basics-423": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodejs-node-server-basics-80-e-fd3"
+  },
+  "/nodejs/npm-pnpm-basics-81b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodejs-npm-pnpm-basics-31-f-aa4"
+  },
+  "/nodejs/setting-up-nodejs-ce4": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodejs-setting-up-nodejs-587-7e5"
+  },
+  "/nodejs/what-is-nodejs-e6e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodejs-what-is-nodejs-67-b-05a"
+  },
+  "/nodejs/working-with-files-6db": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---nodejs-working-with-files-16-c-72d"
+  },
+  "/payments/stripe-checkout-7ee": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---payments-stripe-checkout-257-cca"
+  },
+  "/payments/subscription-lifecycle-f56": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---payments-subscription-lifecycle-7-b-9-00e"
+  },
+  "/performance/optimization-guide-228": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---performance-optimization-guidefd-2-de9"
+  },
+  "/queues/background-jobs-975": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---queues-background-jobsee-9-5c7"
+  },
+  "/rate-limiting/quotas-28a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---rate-limiting-quotas-859-a74"
+  },
+  "/realtime/websockets-c3e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---realtime-websocketsde-7-2bd"
+  },
+  "/reference/common-patterns-b78": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---reference-common-patterns-097-2f3"
+  },
+  "/reference/folder-structure-checklist-a35": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---reference-folder-structure-checklist-4-bd-221"
+  },
+  "/reference/resources-bde": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---reference-resourcesfb-3-702"
+  },
+  "/reference/troubleshooting-72c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---reference-troubleshooting-111-2cc"
+  },
+  "/scaling/high-availability-100": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---scaling-high-availability-695-4a7"
+  },
+  "/search/full-text-search-1e7": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---search-full-text-search-6-dc-805"
+  },
+  "/security/security-guide-da6": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---security-security-guide-1-e-9-3d9"
+  },
+  "/seo-metadata/metadata-api-503": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---seo-metadata-metadata-api-9-e-5-21c"
+  },
+  "/seo-metadata/og-twitter-structured-data-5a4": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---seo-metadata-og-twitter-structured-data-02-d-d4c"
+  },
+  "/seo-metadata/sitemaps-robots-crawl-8d9": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---seo-metadata-sitemaps-robots-crawla-10-b4b"
+  },
+  "/sql-fundamentals-f68": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---sql-fundamentals-3-d-8-461"
+  },
+  "/sql/advanced-queries-d71": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---sql-advanced-queriescb-0-fdd"
+  },
+  "/sql/crud-operations-197": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---sql-crud-operations-197-2dd"
+  },
+  "/sql/database-setup-888": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---sql-database-setupcca-33c"
+  },
+  "/sql/indexing-performance-09f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---sql-indexing-performance-409-42b"
+  },
+  "/sql/relationships-and-joins-b75": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---sql-relationships-and-joins-0-c-8-0b5"
+  },
+  "/sql/sql-fundamentals-703": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---sql-sql-fundamentals-2-c-4-e3a"
+  },
+  "/sql/sql-introduction-018": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---sql-sql-introductiond-4-c-1b2"
+  },
+  "/state-management/client-state-stores-7d3": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---state-management-client-state-storesea-0-a73"
+  },
+  "/state-management/form-state-management-ac8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---state-management-form-state-managementc-5-e-879"
+  },
+  "/state-management/server-vs-client-state-89b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---state-management-server-vs-client-stateae-3-db6"
+  },
+  "/testing/introduction-09f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---testing-introduction-12-b-ec5"
+  },
+  "/transactions/acid-transactions-ad9": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---transactions-acid-transactions-085-189"
+  },
+  "/typescript/basic-types-39b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---typescript-basic-typesa-35-b3b"
+  },
+  "/typescript/functions-types-14f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---typescript-functions-types-1-b-3-a86"
+  },
+  "/typescript/interfaces-types-f73": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---typescript-interfaces-typescf-7-151"
+  },
+  "/typescript/why-typescript-ba3": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---typescript-why-typescriptabd-3df"
+  },
+  "/webhooks/retry-backoff-bc2": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---webhooks-retry-backoffe-45-25f"
+  },
+  "/webhooks/webhook-fundamentals-a55": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---webhooks-webhook-fundamentalsb-29-aac"
+  },
+  "/webhooks/webhook-security-526": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---webhooks-webhook-security-005-94d"
+  },
+  "/-fc9": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---0-e-3-279"
+  }
+}

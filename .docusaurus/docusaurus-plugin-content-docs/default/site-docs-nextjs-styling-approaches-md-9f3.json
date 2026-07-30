@@ -1,0 +1,28 @@
+{
+  "id": "nextjs/styling-approaches",
+  "title": "Styling Approaches",
+  "description": "This is a comprehensive section of the Next.js Full-Stack Mastery documentation.",
+  "source": "@site/docs/nextjs/styling-approaches.md",
+  "sourceDirName": "nextjs",
+  "slug": "/nextjs/styling-approaches",
+  "permalink": "/nextjs/styling-approaches",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/nextjs/styling-approaches.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Styling Approaches"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Components in Next.js",
+    "permalink": "/nextjs/components-in-nextjs"
+  },
+  "next": {
+    "title": "Server Client Components",
+    "permalink": "/nextjs/server-client-components"
+  }
+}

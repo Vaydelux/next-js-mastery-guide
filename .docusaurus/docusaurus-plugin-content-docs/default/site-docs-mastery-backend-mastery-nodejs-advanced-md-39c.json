@@ -1,0 +1,29 @@
+{
+  "id": "mastery/backend-mastery/nodejs-advanced",
+  "title": "Node.js Advanced Patterns",
+  "description": "Production-grade Node.js patterns and architectures",
+  "source": "@site/docs/mastery/backend-mastery/nodejs-advanced.md",
+  "sourceDirName": "mastery/backend-mastery",
+  "slug": "/mastery/backend-mastery/nodejs-advanced",
+  "permalink": "/mastery/backend-mastery/nodejs-advanced",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/mastery/backend-mastery/nodejs-advanced.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Node.js Advanced Patterns",
+    "description": "Production-grade Node.js patterns and architectures"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Advanced JavaScript Mastery",
+    "permalink": "/mastery/foundations-advanced/advanced-javascript"
+  },
+  "next": {
+    "title": "Advanced SQL Mastery",
+    "permalink": "/mastery/database-mastery/sql-advanced"
+  }
+}

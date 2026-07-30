@@ -1,0 +1,28 @@
+{
+  "id": "nextjs/what-is-nextjs",
+  "title": "What is Next.js?",
+  "description": "Next.js is a React framework that makes building full-stack web applications easier. It provides tools for:",
+  "source": "@site/docs/nextjs/what-is-nextjs.md",
+  "sourceDirName": "nextjs",
+  "slug": "/nextjs/what-is-nextjs",
+  "permalink": "/nextjs/what-is-nextjs",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/nextjs/what-is-nextjs.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "What is Next.js?"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Environment Variables",
+    "permalink": "/nodejs/environment-variables"
+  },
+  "next": {
+    "title": "App Router Introduction",
+    "permalink": "/nextjs/app-router-intro"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "state-management/form-state-management",
+  "title": "Form State Management Patterns",
+  "description": "Handle complex form state with Zustand, Server Actions, and React Hook Form",
+  "source": "@site/docs/state-management/form-state-management.md",
+  "sourceDirName": "state-management",
+  "slug": "/state-management/form-state-management",
+  "permalink": "/state-management/form-state-management",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/state-management/form-state-management.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Form State Management Patterns",
+    "description": "Handle complex form state with Zustand, Server Actions, and React Hook Form"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Server vs Client State Boundary",
+    "permalink": "/state-management/server-vs-client-state"
+  },
+  "next": {
+    "title": "Stripe Checkout & Webhooks",
+    "permalink": "/payments/stripe-checkout"
+  }
+}

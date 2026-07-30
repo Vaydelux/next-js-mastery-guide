@@ -1,0 +1,28 @@
+{
+  "id": "typescript/why-typescript",
+  "title": "Why TypeScript?",
+  "description": "TypeScript adds type safety to JavaScript. It catches errors before they happen.",
+  "source": "@site/docs/typescript/why-typescript.md",
+  "sourceDirName": "typescript",
+  "slug": "/typescript/why-typescript",
+  "permalink": "/typescript/why-typescript",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/typescript/why-typescript.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Why TypeScript?"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Sitemaps, Robots & Crawl Control",
+    "permalink": "/seo-metadata/sitemaps-robots-crawl"
+  },
+  "next": {
+    "title": "Basic Types",
+    "permalink": "/typescript/basic-types"
+  }
+}

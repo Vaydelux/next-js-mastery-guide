@@ -1,0 +1,550 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "advanced/api-best-practices",
+              "path": "/advanced/api-best-practices",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "advanced/caching-strategies",
+              "path": "/advanced/caching-strategies",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "advanced/deployment-guide",
+              "path": "/advanced/deployment-guide",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "advanced/middleware-and-auth",
+              "path": "/advanced/middleware-and-auth",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "advanced/pagination-filtering",
+              "path": "/advanced/pagination-filtering",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "advanced/security-practices",
+              "path": "/advanced/security-practices",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "analytics-flags/feature-flags",
+              "path": "/analytics-flags/feature-flags",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "analytics-flags/product-analytics",
+              "path": "/analytics-flags/product-analytics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api-design/rest-api",
+              "path": "/api-design/rest-api",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "authentication/nextauth",
+              "path": "/authentication/nextauth",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "blog",
+              "path": "/blog"
+            },
+            {
+              "id": "blog-crud/create-operation",
+              "path": "/blog-crud/create-operation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "blog-crud/database-design",
+              "path": "/blog-crud/database-design",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "blog-crud/delete-operation",
+              "path": "/blog-crud/delete-operation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "blog-crud/error-handling",
+              "path": "/blog-crud/error-handling",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "blog-crud/folder-structure",
+              "path": "/blog-crud/folder-structure",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "blog-crud/introduction",
+              "path": "/blog-crud/introduction",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "blog-crud/project-setup",
+              "path": "/blog-crud/project-setup",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "blog-crud/read-operation",
+              "path": "/blog-crud/read-operation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "blog-crud/update-operation",
+              "path": "/blog-crud/update-operation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "blog-crud/validation-sanitization",
+              "path": "/blog-crud/validation-sanitization",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "caching/caching-strategies",
+              "path": "/caching/caching-strategies",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "capstone-saas/architecture-tenancy",
+              "path": "/capstone-saas/architecture-tenancy",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "capstone-saas/deploy-rate-limit",
+              "path": "/capstone-saas/deploy-rate-limit",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "capstone-saas/rls-implementation",
+              "path": "/capstone-saas/rls-implementation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "capstone-saas/subscription-gating",
+              "path": "/capstone-saas/subscription-gating",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ci-cd/github-actions",
+              "path": "/ci-cd/github-actions",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "database-advanced/migrations",
+              "path": "/database-advanced/migrations",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "deployment/vercel-deployment",
+              "path": "/deployment/vercel-deployment",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "docker/containerization",
+              "path": "/docker/containerization",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "email/email-notifications",
+              "path": "/email/email-notifications",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "error-handling/error-boundaries",
+              "path": "/error-handling/error-boundaries",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "examples/blog-application",
+              "path": "/examples/blog-application",
+              "sidebar": "examplesSidebar"
+            },
+            {
+              "id": "examples/product-catalog",
+              "path": "/examples/product-catalog",
+              "sidebar": "examplesSidebar"
+            },
+            {
+              "id": "examples/todo-application",
+              "path": "/examples/todo-application",
+              "sidebar": "examplesSidebar"
+            },
+            {
+              "id": "file-uploads/image-uploads",
+              "path": "/file-uploads/image-uploads",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "forms-validation/complex-forms",
+              "path": "/forms-validation/complex-forms",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "forms-validation/react-hook-form-server-actions",
+              "path": "/forms-validation/react-hook-form-server-actions",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "forms-validation/schema-validation",
+              "path": "/forms-validation/schema-validation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "foundations/apis-and-http",
+              "path": "/foundations/apis-and-http",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "foundations/async-programming",
+              "path": "/foundations/async-programming",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "foundations/html-css-basics",
+              "path": "/foundations/html-css-basics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "foundations/javascript-essentials",
+              "path": "/foundations/javascript-essentials",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started",
+              "path": "/getting-started"
+            },
+            {
+              "id": "i18n-accessibility/accessibility",
+              "path": "/i18n-accessibility/accessibility",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "i18n-accessibility/internationalization",
+              "path": "/i18n-accessibility/internationalization",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "i18n-accessibility/rtl-languages",
+              "path": "/i18n-accessibility/rtl-languages",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "mastery/backend-mastery/nodejs-advanced",
+              "path": "/mastery/backend-mastery/nodejs-advanced",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "mastery/database-mastery/sql-advanced",
+              "path": "/mastery/database-mastery/sql-advanced",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "mastery/foundations-advanced/advanced-javascript",
+              "path": "/mastery/foundations-advanced/advanced-javascript",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "mastery/MASTERY_GUIDE",
+              "path": "/mastery/MASTERY_GUIDE",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "monitoring/logging-monitoring",
+              "path": "/monitoring/logging-monitoring",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "nextjs-basics",
+              "path": "/nextjs-basics"
+            },
+            {
+              "id": "nextjs/app-router-intro",
+              "path": "/nextjs/app-router-intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "nextjs/components-in-nextjs",
+              "path": "/nextjs/components-in-nextjs",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "nextjs/file-based-routing",
+              "path": "/nextjs/file-based-routing",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "nextjs/pages-and-layouts",
+              "path": "/nextjs/pages-and-layouts",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "nextjs/server-client-components",
+              "path": "/nextjs/server-client-components",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "nextjs/styling-approaches",
+              "path": "/nextjs/styling-approaches",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "nextjs/what-is-nextjs",
+              "path": "/nextjs/what-is-nextjs",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "nodejs/environment-variables",
+              "path": "/nodejs/environment-variables",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "nodejs/modules-and-exports",
+              "path": "/nodejs/modules-and-exports",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "nodejs/node-server-basics",
+              "path": "/nodejs/node-server-basics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "nodejs/npm-pnpm-basics",
+              "path": "/nodejs/npm-pnpm-basics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "nodejs/setting-up-nodejs",
+              "path": "/nodejs/setting-up-nodejs",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "nodejs/what-is-nodejs",
+              "path": "/nodejs/what-is-nodejs",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "nodejs/working-with-files",
+              "path": "/nodejs/working-with-files",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "payments/stripe-checkout",
+              "path": "/payments/stripe-checkout",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "payments/subscription-lifecycle",
+              "path": "/payments/subscription-lifecycle",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "performance/optimization-guide",
+              "path": "/performance/optimization-guide",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "queues/background-jobs",
+              "path": "/queues/background-jobs",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "rate-limiting/quotas",
+              "path": "/rate-limiting/quotas",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "realtime/websockets",
+              "path": "/realtime/websockets",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "reference/common-patterns",
+              "path": "/reference/common-patterns",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "reference/folder-structure-checklist",
+              "path": "/reference/folder-structure-checklist",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "reference/resources",
+              "path": "/reference/resources",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "reference/troubleshooting",
+              "path": "/reference/troubleshooting",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "scaling/high-availability",
+              "path": "/scaling/high-availability",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "search/full-text-search",
+              "path": "/search/full-text-search",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "security/security-guide",
+              "path": "/security/security-guide",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "seo-metadata/metadata-api",
+              "path": "/seo-metadata/metadata-api",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "seo-metadata/og-twitter-structured-data",
+              "path": "/seo-metadata/og-twitter-structured-data",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "seo-metadata/sitemaps-robots-crawl",
+              "path": "/seo-metadata/sitemaps-robots-crawl",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "sql-fundamentals",
+              "path": "/sql-fundamentals"
+            },
+            {
+              "id": "sql/advanced-queries",
+              "path": "/sql/advanced-queries",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "sql/crud-operations",
+              "path": "/sql/crud-operations",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "sql/database-setup",
+              "path": "/sql/database-setup",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "sql/indexing-performance",
+              "path": "/sql/indexing-performance",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "sql/relationships-and-joins",
+              "path": "/sql/relationships-and-joins",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "sql/sql-fundamentals",
+              "path": "/sql/sql-fundamentals",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "sql/sql-introduction",
+              "path": "/sql/sql-introduction",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "state-management/client-state-stores",
+              "path": "/state-management/client-state-stores",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "state-management/form-state-management",
+              "path": "/state-management/form-state-management",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "state-management/server-vs-client-state",
+              "path": "/state-management/server-vs-client-state",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "testing/introduction",
+              "path": "/testing/introduction",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "transactions/acid-transactions",
+              "path": "/transactions/acid-transactions",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "typescript/basic-types",
+              "path": "/typescript/basic-types",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "typescript/functions-types",
+              "path": "/typescript/functions-types",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "typescript/interfaces-types",
+              "path": "/typescript/interfaces-types",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "typescript/why-typescript",
+              "path": "/typescript/why-typescript",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "webhooks/retry-backoff",
+              "path": "/webhooks/retry-backoff",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "webhooks/webhook-fundamentals",
+              "path": "/webhooks/webhook-fundamentals",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "webhooks/webhook-security",
+              "path": "/webhooks/webhook-security",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/",
+                "label": "intro"
+              }
+            },
+            "examplesSidebar": {
+              "link": {
+                "path": "/examples/blog-application",
+                "label": "examples/blog-application"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

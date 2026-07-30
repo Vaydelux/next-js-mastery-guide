@@ -1,0 +1,28 @@
+{
+  "id": "examples/todo-application",
+  "title": "Todo Application",
+  "description": "This is a comprehensive section of the Next.js Full-Stack Mastery documentation.",
+  "source": "@site/docs/examples/todo-application.md",
+  "sourceDirName": "examples",
+  "slug": "/examples/todo-application",
+  "permalink": "/examples/todo-application",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/examples/todo-application.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Todo Application"
+  },
+  "sidebar": "examplesSidebar",
+  "previous": {
+    "title": "Blog Application",
+    "permalink": "/examples/blog-application"
+  },
+  "next": {
+    "title": "Product Catalog",
+    "permalink": "/examples/product-catalog"
+  }
+}

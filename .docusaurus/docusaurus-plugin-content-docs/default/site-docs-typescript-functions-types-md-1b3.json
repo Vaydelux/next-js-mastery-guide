@@ -1,0 +1,28 @@
+{
+  "id": "typescript/functions-types",
+  "title": "Functions with Types",
+  "description": "Function Parameters",
+  "source": "@site/docs/typescript/functions-types.md",
+  "sourceDirName": "typescript",
+  "slug": "/typescript/functions-types",
+  "permalink": "/typescript/functions-types",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/typescript/functions-types.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Functions with Types"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Basic Types",
+    "permalink": "/typescript/basic-types"
+  },
+  "next": {
+    "title": "Interfaces & Type Aliases",
+    "permalink": "/typescript/interfaces-types"
+  }
+}

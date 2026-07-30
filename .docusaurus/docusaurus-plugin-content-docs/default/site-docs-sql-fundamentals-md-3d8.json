@@ -1,0 +1,21 @@
+{
+  "id": "sql-fundamentals",
+  "title": "SQL Fundamentals (Quick Start)",
+  "description": "Essential SQL for full-stack developers — direct link to comprehensive guide",
+  "source": "@site/docs/sql-fundamentals.md",
+  "sourceDirName": ".",
+  "slug": "/sql-fundamentals",
+  "permalink": "/sql-fundamentals",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/sql-fundamentals.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "id": "sql-fundamentals",
+    "title": "SQL Fundamentals (Quick Start)",
+    "description": "Essential SQL for full-stack developers — direct link to comprehensive guide",
+    "sidebar_position": 0
+  }
+}

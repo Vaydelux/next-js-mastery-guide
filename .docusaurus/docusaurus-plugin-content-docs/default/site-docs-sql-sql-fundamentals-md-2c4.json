@@ -1,0 +1,28 @@
+{
+  "id": "sql/sql-fundamentals",
+  "title": "SQL Fundamentals",
+  "description": "What is SQL?",
+  "source": "@site/docs/sql/sql-fundamentals.md",
+  "sourceDirName": "sql",
+  "slug": "/sql/sql-fundamentals",
+  "permalink": "/sql/sql-fundamentals",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/sql/sql-fundamentals.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "SQL Fundamentals"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Database Setup & Configuration",
+    "permalink": "/sql/database-setup"
+  },
+  "next": {
+    "title": "CRUD Operations",
+    "permalink": "/sql/crud-operations"
+  }
+}

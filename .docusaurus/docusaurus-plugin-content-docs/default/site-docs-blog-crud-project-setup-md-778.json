@@ -1,0 +1,28 @@
+{
+  "id": "blog-crud/project-setup",
+  "title": "Project Setup",
+  "description": "Let's set up a Next.js project with all the necessary tools and configurations.",
+  "source": "@site/docs/blog-crud/project-setup.md",
+  "sourceDirName": "blog-crud",
+  "slug": "/blog-crud/project-setup",
+  "permalink": "/blog-crud/project-setup",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/blog-crud/project-setup.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Project Setup"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Blog CRUD Masterclass",
+    "permalink": "/blog-crud/introduction"
+  },
+  "next": {
+    "title": "Database Design",
+    "permalink": "/blog-crud/database-design"
+  }
+}

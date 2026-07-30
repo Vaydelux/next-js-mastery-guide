@@ -1,0 +1,21 @@
+{
+  "id": "getting-started",
+  "title": "Getting Started",
+  "description": "Start your journey to Next.js Full-Stack Mastery",
+  "source": "@site/docs/getting-started.md",
+  "sourceDirName": ".",
+  "slug": "/getting-started",
+  "permalink": "/getting-started",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/getting-started.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "id": "getting-started",
+    "title": "Getting Started",
+    "description": "Start your journey to Next.js Full-Stack Mastery",
+    "sidebar_position": 0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "advanced/middleware-and-auth",
+  "title": "Middleware And Auth",
+  "description": "This is a comprehensive section of the Next.js Full-Stack Mastery documentation.",
+  "source": "@site/docs/advanced/middleware-and-auth.md",
+  "sourceDirName": "advanced",
+  "slug": "/advanced/middleware-and-auth",
+  "permalink": "/advanced/middleware-and-auth",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/advanced/middleware-and-auth.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Middleware And Auth"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Advanced SQL Mastery",
+    "permalink": "/mastery/database-mastery/sql-advanced"
+  },
+  "next": {
+    "title": "Pagination Filtering",
+    "permalink": "/advanced/pagination-filtering"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "blog-crud/validation-sanitization",
+  "title": "Validation & Sanitization",
+  "description": "Protecting your application from invalid or malicious data.",
+  "source": "@site/docs/blog-crud/validation-sanitization.md",
+  "sourceDirName": "blog-crud",
+  "slug": "/blog-crud/validation-sanitization",
+  "permalink": "/blog-crud/validation-sanitization",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/blog-crud/validation-sanitization.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 10,
+  "frontMatter": {
+    "sidebar_position": 10,
+    "title": "Validation & Sanitization"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Error Handling & Edge Cases",
+    "permalink": "/blog-crud/error-handling"
+  },
+  "next": {
+    "title": "Testing & Quality Assurance",
+    "permalink": "/testing/introduction"
+  }
+}

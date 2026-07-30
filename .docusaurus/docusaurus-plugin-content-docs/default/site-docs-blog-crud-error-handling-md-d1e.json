@@ -1,0 +1,28 @@
+{
+  "id": "blog-crud/error-handling",
+  "title": "Error Handling & Edge Cases",
+  "description": "Proper error handling makes your app reliable and user-friendly.",
+  "source": "@site/docs/blog-crud/error-handling.md",
+  "sourceDirName": "blog-crud",
+  "slug": "/blog-crud/error-handling",
+  "permalink": "/blog-crud/error-handling",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/blog-crud/error-handling.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 9,
+  "frontMatter": {
+    "sidebar_position": 9,
+    "title": "Error Handling & Edge Cases"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Delete Operation (DELETE)",
+    "permalink": "/blog-crud/delete-operation"
+  },
+  "next": {
+    "title": "Validation & Sanitization",
+    "permalink": "/blog-crud/validation-sanitization"
+  }
+}

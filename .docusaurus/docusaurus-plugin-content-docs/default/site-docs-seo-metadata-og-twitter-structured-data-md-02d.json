@@ -1,0 +1,29 @@
+{
+  "id": "seo-metadata/og-twitter-structured-data",
+  "title": "OpenGraph, Twitter Cards & Structured Data",
+  "description": "Generate dynamic social previews and semantic data markup",
+  "source": "@site/docs/seo-metadata/og-twitter-structured-data.md",
+  "sourceDirName": "seo-metadata",
+  "slug": "/seo-metadata/og-twitter-structured-data",
+  "permalink": "/seo-metadata/og-twitter-structured-data",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/seo-metadata/og-twitter-structured-data.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "OpenGraph, Twitter Cards & Structured Data",
+    "description": "Generate dynamic social previews and semantic data markup"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Metadata API Fundamentals",
+    "permalink": "/seo-metadata/metadata-api"
+  },
+  "next": {
+    "title": "Sitemaps, Robots & Crawl Control",
+    "permalink": "/seo-metadata/sitemaps-robots-crawl"
+  }
+}

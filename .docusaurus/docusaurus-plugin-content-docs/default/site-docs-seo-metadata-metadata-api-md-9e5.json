@@ -1,0 +1,29 @@
+{
+  "id": "seo-metadata/metadata-api",
+  "title": "Metadata API Fundamentals",
+  "description": "Master static and dynamic metadata in Next.js App Router",
+  "source": "@site/docs/seo-metadata/metadata-api.md",
+  "sourceDirName": "seo-metadata",
+  "slug": "/seo-metadata/metadata-api",
+  "permalink": "/seo-metadata/metadata-api",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/seo-metadata/metadata-api.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Metadata API Fundamentals",
+    "description": "Master static and dynamic metadata in Next.js App Router"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Server Client Components",
+    "permalink": "/nextjs/server-client-components"
+  },
+  "next": {
+    "title": "OpenGraph, Twitter Cards & Structured Data",
+    "permalink": "/seo-metadata/og-twitter-structured-data"
+  }
+}

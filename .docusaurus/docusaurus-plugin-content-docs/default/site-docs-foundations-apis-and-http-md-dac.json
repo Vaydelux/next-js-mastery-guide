@@ -1,0 +1,29 @@
+{
+  "id": "foundations/apis-and-http",
+  "title": "APIs & HTTP Fundamentals",
+  "description": "Understand REST APIs and HTTP communication",
+  "source": "@site/docs/foundations/apis-and-http.md",
+  "sourceDirName": "foundations",
+  "slug": "/foundations/apis-and-http",
+  "permalink": "/foundations/apis-and-http",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/foundations/apis-and-http.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "APIs & HTTP Fundamentals",
+    "description": "Understand REST APIs and HTTP communication"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Asynchronous Programming",
+    "permalink": "/foundations/async-programming"
+  },
+  "next": {
+    "title": "What is Node.js?",
+    "permalink": "/nodejs/what-is-nodejs"
+  }
+}

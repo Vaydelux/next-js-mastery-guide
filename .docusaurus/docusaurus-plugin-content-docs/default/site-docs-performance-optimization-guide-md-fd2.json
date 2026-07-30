@@ -1,0 +1,28 @@
+{
+  "id": "performance/optimization-guide",
+  "title": "Performance Optimization Guide",
+  "description": "Building fast applications that users love.",
+  "source": "@site/docs/performance/optimization-guide.md",
+  "sourceDirName": "performance",
+  "slug": "/performance/optimization-guide",
+  "permalink": "/performance/optimization-guide",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/performance/optimization-guide.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Performance Optimization Guide"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Testing & Quality Assurance",
+    "permalink": "/testing/introduction"
+  },
+  "next": {
+    "title": "WebSockets & Real-Time Features",
+    "permalink": "/realtime/websockets"
+  }
+}

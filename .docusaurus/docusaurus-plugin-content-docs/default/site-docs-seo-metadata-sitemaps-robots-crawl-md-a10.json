@@ -1,0 +1,29 @@
+{
+  "id": "seo-metadata/sitemaps-robots-crawl",
+  "title": "Sitemaps, Robots & Crawl Control",
+  "description": "Generate sitemaps from your database and control search engine crawling",
+  "source": "@site/docs/seo-metadata/sitemaps-robots-crawl.md",
+  "sourceDirName": "seo-metadata",
+  "slug": "/seo-metadata/sitemaps-robots-crawl",
+  "permalink": "/seo-metadata/sitemaps-robots-crawl",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/seo-metadata/sitemaps-robots-crawl.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Sitemaps, Robots & Crawl Control",
+    "description": "Generate sitemaps from your database and control search engine crawling"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "OpenGraph, Twitter Cards & Structured Data",
+    "permalink": "/seo-metadata/og-twitter-structured-data"
+  },
+  "next": {
+    "title": "Why TypeScript?",
+    "permalink": "/typescript/why-typescript"
+  }
+}

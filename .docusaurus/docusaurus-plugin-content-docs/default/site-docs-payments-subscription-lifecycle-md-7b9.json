@@ -1,0 +1,29 @@
+{
+  "id": "payments/subscription-lifecycle",
+  "title": "Subscription Lifecycle",
+  "description": "Manage subscription states, billing, and customer portal",
+  "source": "@site/docs/payments/subscription-lifecycle.md",
+  "sourceDirName": "payments",
+  "slug": "/payments/subscription-lifecycle",
+  "permalink": "/payments/subscription-lifecycle",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/payments/subscription-lifecycle.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Subscription Lifecycle",
+    "description": "Manage subscription states, billing, and customer portal"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Stripe Checkout & Webhooks",
+    "permalink": "/payments/stripe-checkout"
+  },
+  "next": {
+    "title": "Product Analytics Fundamentals",
+    "permalink": "/analytics-flags/product-analytics"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "payments/stripe-checkout",
+  "title": "Stripe Checkout & Webhooks",
+  "description": "Implement secure payment processing and webhook handling",
+  "source": "@site/docs/payments/stripe-checkout.md",
+  "sourceDirName": "payments",
+  "slug": "/payments/stripe-checkout",
+  "permalink": "/payments/stripe-checkout",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/payments/stripe-checkout.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Stripe Checkout & Webhooks",
+    "description": "Implement secure payment processing and webhook handling"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Form State Management Patterns",
+    "permalink": "/state-management/form-state-management"
+  },
+  "next": {
+    "title": "Subscription Lifecycle",
+    "permalink": "/payments/subscription-lifecycle"
+  }
+}

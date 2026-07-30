@@ -1,0 +1,21 @@
+{
+  "id": "blog",
+  "title": "Blog (News & Updates)",
+  "description": "Latest updates, patterns, and insights",
+  "source": "@site/docs/blog.md",
+  "sourceDirName": ".",
+  "slug": "/blog",
+  "permalink": "/blog",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/blog.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "id": "blog",
+    "title": "Blog (News & Updates)",
+    "description": "Latest updates, patterns, and insights",
+    "sidebar_position": 0
+  }
+}

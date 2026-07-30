@@ -1,0 +1,28 @@
+{
+  "id": "advanced/api-best-practices",
+  "title": "Api Best Practices",
+  "description": "This is a comprehensive section of the Next.js Full-Stack Mastery documentation.",
+  "source": "@site/docs/advanced/api-best-practices.md",
+  "sourceDirName": "advanced",
+  "slug": "/advanced/api-best-practices",
+  "permalink": "/advanced/api-best-practices",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/advanced/api-best-practices.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Api Best Practices"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Caching Strategies",
+    "permalink": "/advanced/caching-strategies"
+  },
+  "next": {
+    "title": "Security Practices",
+    "permalink": "/advanced/security-practices"
+  }
+}

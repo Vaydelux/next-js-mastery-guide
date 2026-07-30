@@ -1,0 +1,29 @@
+{
+  "id": "forms-validation/schema-validation",
+  "title": "Schema-First Validation with Zod",
+  "description": "Define validation once, use everywhere with Zod and TypeScript",
+  "source": "@site/docs/forms-validation/schema-validation.md",
+  "sourceDirName": "forms-validation",
+  "slug": "/forms-validation/schema-validation",
+  "permalink": "/forms-validation/schema-validation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/forms-validation/schema-validation.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Schema-First Validation with Zod",
+    "description": "Define validation once, use everywhere with Zod and TypeScript"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Authentication with NextAuth.js",
+    "permalink": "/authentication/nextauth"
+  },
+  "next": {
+    "title": "React Hook Form & Server Actions",
+    "permalink": "/forms-validation/react-hook-form-server-actions"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "intro",
+  "title": "🚀 Next.js Full-Stack Mastery: Zero to Mastery",
+  "description": "The complete guide to building production-ready web applications with Next.js 16 and PostgreSQL",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/",
+  "permalink": "/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "sidebar_position": 0,
+    "slug": "/"
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "HTML & CSS Basics",
+    "permalink": "/foundations/html-css-basics"
+  }
+}

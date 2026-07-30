@@ -1,0 +1,29 @@
+{
+  "id": "webhooks/webhook-security",
+  "title": "Webhook Security Best Practices",
+  "description": "Secure webhook endpoints against attacks and data leaks",
+  "source": "@site/docs/webhooks/webhook-security.md",
+  "sourceDirName": "webhooks",
+  "slug": "/webhooks/webhook-security",
+  "permalink": "/webhooks/webhook-security",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/webhooks/webhook-security.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Webhook Security Best Practices",
+    "description": "Secure webhook endpoints against attacks and data leaks"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Implementing Retry & Backoff Logic",
+    "permalink": "/webhooks/retry-backoff"
+  },
+  "next": {
+    "title": "Error Handling & Error Boundaries",
+    "permalink": "/error-handling/error-boundaries"
+  }
+}

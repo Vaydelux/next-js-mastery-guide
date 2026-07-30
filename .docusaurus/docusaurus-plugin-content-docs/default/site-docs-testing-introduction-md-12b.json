@@ -1,0 +1,28 @@
+{
+  "id": "testing/introduction",
+  "title": "Testing & Quality Assurance",
+  "description": "Testing ensures your code works correctly and prevents bugs in production.",
+  "source": "@site/docs/testing/introduction.md",
+  "sourceDirName": "testing",
+  "slug": "/testing/introduction",
+  "permalink": "/testing/introduction",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/testing/introduction.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Testing & Quality Assurance"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Validation & Sanitization",
+    "permalink": "/blog-crud/validation-sanitization"
+  },
+  "next": {
+    "title": "Performance Optimization Guide",
+    "permalink": "/performance/optimization-guide"
+  }
+}

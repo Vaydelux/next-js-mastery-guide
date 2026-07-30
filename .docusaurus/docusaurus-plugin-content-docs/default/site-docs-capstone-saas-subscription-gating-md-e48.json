@@ -1,0 +1,29 @@
+{
+  "id": "capstone-saas/subscription-gating",
+  "title": "Subscription Gating",
+  "description": "Wire subscription status to feature access - the composability point",
+  "source": "@site/docs/capstone-saas/subscription-gating.md",
+  "sourceDirName": "capstone-saas",
+  "slug": "/capstone-saas/subscription-gating",
+  "permalink": "/capstone-saas/subscription-gating",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/capstone-saas/subscription-gating.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Subscription Gating",
+    "description": "Wire subscription status to feature access - the composability point"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Schema & RLS Implementation",
+    "permalink": "/capstone-saas/rls-implementation"
+  },
+  "next": {
+    "title": "Deploy & Rate Limit",
+    "permalink": "/capstone-saas/deploy-rate-limit"
+  }
+}

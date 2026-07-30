@@ -1,0 +1,28 @@
+{
+  "id": "docker/containerization",
+  "title": "Docker & Containerization",
+  "description": "Containerize your application for consistent deployment.",
+  "source": "@site/docs/docker/containerization.md",
+  "sourceDirName": "docker",
+  "slug": "/docker/containerization",
+  "permalink": "/docker/containerization",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/docker/containerization.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Docker & Containerization"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Monitoring & Logging",
+    "permalink": "/monitoring/logging-monitoring"
+  },
+  "next": {
+    "title": "CI/CD with GitHub Actions",
+    "permalink": "/ci-cd/github-actions"
+  }
+}

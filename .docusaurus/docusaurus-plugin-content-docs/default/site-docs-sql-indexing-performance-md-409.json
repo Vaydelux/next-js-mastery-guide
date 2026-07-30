@@ -1,0 +1,28 @@
+{
+  "id": "sql/indexing-performance",
+  "title": "Indexing Performance",
+  "description": "This is a comprehensive section of the Next.js Full-Stack Mastery documentation.",
+  "source": "@site/docs/sql/indexing-performance.md",
+  "sourceDirName": "sql",
+  "slug": "/sql/indexing-performance",
+  "permalink": "/sql/indexing-performance",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/sql/indexing-performance.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Indexing Performance"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Relationships & Joins",
+    "permalink": "/sql/relationships-and-joins"
+  },
+  "next": {
+    "title": "Blog CRUD Masterclass",
+    "permalink": "/blog-crud/introduction"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "blog-crud/read-operation",
+  "title": "Read Operation (GET)",
+  "description": "The Read operation retrieves data from the database. It's the most common operation in most applications.",
+  "source": "@site/docs/blog-crud/read-operation.md",
+  "sourceDirName": "blog-crud",
+  "slug": "/blog-crud/read-operation",
+  "permalink": "/blog-crud/read-operation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/blog-crud/read-operation.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "Read Operation (GET)"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Folder Structure & Organization",
+    "permalink": "/blog-crud/folder-structure"
+  },
+  "next": {
+    "title": "Create Operation (POST)",
+    "permalink": "/blog-crud/create-operation"
+  }
+}

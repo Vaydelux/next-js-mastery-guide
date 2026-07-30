@@ -1,0 +1,28 @@
+{
+  "id": "realtime/websockets",
+  "title": "WebSockets & Real-Time Features",
+  "description": "Build live, interactive applications that update instantly.",
+  "source": "@site/docs/realtime/websockets.md",
+  "sourceDirName": "realtime",
+  "slug": "/realtime/websockets",
+  "permalink": "/realtime/websockets",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/realtime/websockets.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "WebSockets & Real-Time Features"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Performance Optimization Guide",
+    "permalink": "/performance/optimization-guide"
+  },
+  "next": {
+    "title": "Database Migrations",
+    "permalink": "/database-advanced/migrations"
+  }
+}

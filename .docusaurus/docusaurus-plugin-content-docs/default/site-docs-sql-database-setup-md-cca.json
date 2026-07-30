@@ -1,0 +1,28 @@
+{
+  "id": "sql/database-setup",
+  "title": "Database Setup & Configuration",
+  "description": "Learn how to set up PostgreSQL and connect it to your Node.js application.",
+  "source": "@site/docs/sql/database-setup.md",
+  "sourceDirName": "sql",
+  "slug": "/sql/database-setup",
+  "permalink": "/sql/database-setup",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/sql/database-setup.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Database Setup & Configuration"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "SQL Introduction",
+    "permalink": "/sql/sql-introduction"
+  },
+  "next": {
+    "title": "SQL Fundamentals",
+    "permalink": "/sql/sql-fundamentals"
+  }
+}

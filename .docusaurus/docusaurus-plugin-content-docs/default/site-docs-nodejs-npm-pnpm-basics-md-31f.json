@@ -1,0 +1,28 @@
+{
+  "id": "nodejs/npm-pnpm-basics",
+  "title": "npm & pnpm Basics",
+  "description": "What is npm?",
+  "source": "@site/docs/nodejs/npm-pnpm-basics.md",
+  "sourceDirName": "nodejs",
+  "slug": "/nodejs/npm-pnpm-basics",
+  "permalink": "/nodejs/npm-pnpm-basics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/nodejs/npm-pnpm-basics.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "npm & pnpm Basics"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Setting Up Node.js",
+    "permalink": "/nodejs/setting-up-nodejs"
+  },
+  "next": {
+    "title": "Modules & Exports",
+    "permalink": "/nodejs/modules-and-exports"
+  }
+}

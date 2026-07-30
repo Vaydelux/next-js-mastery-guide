@@ -1,0 +1,28 @@
+{
+  "id": "deployment/vercel-deployment",
+  "title": "Deployment on Vercel",
+  "description": "Deploy your Next.js application in seconds.",
+  "source": "@site/docs/deployment/vercel-deployment.md",
+  "sourceDirName": "deployment",
+  "slug": "/deployment/vercel-deployment",
+  "permalink": "/deployment/vercel-deployment",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/deployment/vercel-deployment.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Deployment on Vercel"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Rate Limiting & API Quotas",
+    "permalink": "/rate-limiting/quotas"
+  },
+  "next": {
+    "title": "Mastery: Advanced Full-Stack Development",
+    "permalink": "/mastery/MASTERY_GUIDE"
+  }
+}

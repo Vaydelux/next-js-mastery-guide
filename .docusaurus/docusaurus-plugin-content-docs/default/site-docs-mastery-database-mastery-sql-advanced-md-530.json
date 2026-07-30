@@ -1,0 +1,29 @@
+{
+  "id": "mastery/database-mastery/sql-advanced",
+  "title": "Advanced SQL Mastery",
+  "description": "Production-grade SQL patterns, optimization, and architecture",
+  "source": "@site/docs/mastery/database-mastery/sql-advanced.md",
+  "sourceDirName": "mastery/database-mastery",
+  "slug": "/mastery/database-mastery/sql-advanced",
+  "permalink": "/mastery/database-mastery/sql-advanced",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/mastery/database-mastery/sql-advanced.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Advanced SQL Mastery",
+    "description": "Production-grade SQL patterns, optimization, and architecture"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Node.js Advanced Patterns",
+    "permalink": "/mastery/backend-mastery/nodejs-advanced"
+  },
+  "next": {
+    "title": "Middleware And Auth",
+    "permalink": "/advanced/middleware-and-auth"
+  }
+}

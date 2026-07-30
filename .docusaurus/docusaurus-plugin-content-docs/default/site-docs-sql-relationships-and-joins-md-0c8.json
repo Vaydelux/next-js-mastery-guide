@@ -1,0 +1,28 @@
+{
+  "id": "sql/relationships-and-joins",
+  "title": "Relationships & Joins",
+  "description": "Foreign Keys",
+  "source": "@site/docs/sql/relationships-and-joins.md",
+  "sourceDirName": "sql",
+  "slug": "/sql/relationships-and-joins",
+  "permalink": "/sql/relationships-and-joins",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/sql/relationships-and-joins.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "Relationships & Joins"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Advanced Queries",
+    "permalink": "/sql/advanced-queries"
+  },
+  "next": {
+    "title": "Indexing Performance",
+    "permalink": "/sql/indexing-performance"
+  }
+}

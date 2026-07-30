@@ -1,0 +1,28 @@
+{
+  "id": "nextjs/server-client-components",
+  "title": "Server Client Components",
+  "description": "This is a comprehensive section of the Next.js Full-Stack Mastery documentation.",
+  "source": "@site/docs/nextjs/server-client-components.md",
+  "sourceDirName": "nextjs",
+  "slug": "/nextjs/server-client-components",
+  "permalink": "/nextjs/server-client-components",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/nextjs/server-client-components.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Server Client Components"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Styling Approaches",
+    "permalink": "/nextjs/styling-approaches"
+  },
+  "next": {
+    "title": "Metadata API Fundamentals",
+    "permalink": "/seo-metadata/metadata-api"
+  }
+}

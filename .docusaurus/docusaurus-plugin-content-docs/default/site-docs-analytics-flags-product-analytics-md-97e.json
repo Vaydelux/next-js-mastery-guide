@@ -1,0 +1,29 @@
+{
+  "id": "analytics-flags/product-analytics",
+  "title": "Product Analytics Fundamentals",
+  "description": "Event tracking architecture - vendor-agnostic, composing with existing Payments",
+  "source": "@site/docs/analytics-flags/product-analytics.md",
+  "sourceDirName": "analytics-flags",
+  "slug": "/analytics-flags/product-analytics",
+  "permalink": "/analytics-flags/product-analytics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/analytics-flags/product-analytics.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Product Analytics Fundamentals",
+    "description": "Event tracking architecture - vendor-agnostic, composing with existing Payments"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Subscription Lifecycle",
+    "permalink": "/payments/subscription-lifecycle"
+  },
+  "next": {
+    "title": "Feature Flags & Gradual Rollout",
+    "permalink": "/analytics-flags/feature-flags"
+  }
+}

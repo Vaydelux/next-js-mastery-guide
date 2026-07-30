@@ -1,0 +1,29 @@
+{
+  "id": "capstone-saas/rls-implementation",
+  "title": "Schema & RLS Implementation",
+  "description": "Implement Row-Level Security policies to enforce tenant isolation",
+  "source": "@site/docs/capstone-saas/rls-implementation.md",
+  "sourceDirName": "capstone-saas",
+  "slug": "/capstone-saas/rls-implementation",
+  "permalink": "/capstone-saas/rls-implementation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/capstone-saas/rls-implementation.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Schema & RLS Implementation",
+    "description": "Implement Row-Level Security policies to enforce tenant isolation"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Architecture & Tenancy Decision",
+    "permalink": "/capstone-saas/architecture-tenancy"
+  },
+  "next": {
+    "title": "Subscription Gating",
+    "permalink": "/capstone-saas/subscription-gating"
+  }
+}

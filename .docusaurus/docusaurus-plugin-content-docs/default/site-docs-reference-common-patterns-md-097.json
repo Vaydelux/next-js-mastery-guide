@@ -1,0 +1,28 @@
+{
+  "id": "reference/common-patterns",
+  "title": "Common Patterns",
+  "description": "Reusable patterns you'll use throughout your application.",
+  "source": "@site/docs/reference/common-patterns.md",
+  "sourceDirName": "reference",
+  "slug": "/reference/common-patterns",
+  "permalink": "/reference/common-patterns",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/reference/common-patterns.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Common Patterns"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Folder Structure Checklist",
+    "permalink": "/reference/folder-structure-checklist"
+  },
+  "next": {
+    "title": "Coming Soon",
+    "permalink": "/reference/troubleshooting"
+  }
+}

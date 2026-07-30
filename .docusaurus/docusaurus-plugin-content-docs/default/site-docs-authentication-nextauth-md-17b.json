@@ -1,0 +1,28 @@
+{
+  "id": "authentication/nextauth",
+  "title": "Authentication with NextAuth.js",
+  "description": "Secure user authentication in Next.js applications.",
+  "source": "@site/docs/authentication/nextauth.md",
+  "sourceDirName": "authentication",
+  "slug": "/authentication/nextauth",
+  "permalink": "/authentication/nextauth",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/authentication/nextauth.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Authentication with NextAuth.js"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "File Upload & Image Handling",
+    "permalink": "/file-uploads/image-uploads"
+  },
+  "next": {
+    "title": "Schema-First Validation with Zod",
+    "permalink": "/forms-validation/schema-validation"
+  }
+}

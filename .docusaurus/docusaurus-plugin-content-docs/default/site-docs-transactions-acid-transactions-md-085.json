@@ -1,0 +1,28 @@
+{
+  "id": "transactions/acid-transactions",
+  "title": "Database Transactions & ACID",
+  "description": "Ensure data consistency with atomic operations.",
+  "source": "@site/docs/transactions/acid-transactions.md",
+  "sourceDirName": "transactions",
+  "slug": "/transactions/acid-transactions",
+  "permalink": "/transactions/acid-transactions",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/transactions/acid-transactions.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Database Transactions & ACID"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Deploy & Rate Limit",
+    "permalink": "/capstone-saas/deploy-rate-limit"
+  },
+  "next": {
+    "title": "Full-Text Search Implementation",
+    "permalink": "/search/full-text-search"
+  }
+}

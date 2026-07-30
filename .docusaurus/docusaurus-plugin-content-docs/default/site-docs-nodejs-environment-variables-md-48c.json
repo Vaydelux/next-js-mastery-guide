@@ -1,0 +1,28 @@
+{
+  "id": "nodejs/environment-variables",
+  "title": "Environment Variables",
+  "description": "This is a comprehensive section of the Next.js Full-Stack Mastery documentation.",
+  "source": "@site/docs/nodejs/environment-variables.md",
+  "sourceDirName": "nodejs",
+  "slug": "/nodejs/environment-variables",
+  "permalink": "/nodejs/environment-variables",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/nodejs/environment-variables.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Environment Variables"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Node Server Basics",
+    "permalink": "/nodejs/node-server-basics"
+  },
+  "next": {
+    "title": "What is Next.js?",
+    "permalink": "/nextjs/what-is-nextjs"
+  }
+}

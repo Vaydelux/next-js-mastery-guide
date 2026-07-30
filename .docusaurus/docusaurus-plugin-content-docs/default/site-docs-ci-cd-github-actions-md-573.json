@@ -1,0 +1,28 @@
+{
+  "id": "ci-cd/github-actions",
+  "title": "CI/CD with GitHub Actions",
+  "description": "Automate testing and deployment.",
+  "source": "@site/docs/ci-cd/github-actions.md",
+  "sourceDirName": "ci-cd",
+  "slug": "/ci-cd/github-actions",
+  "permalink": "/ci-cd/github-actions",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/ci-cd/github-actions.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "CI/CD with GitHub Actions"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Docker & Containerization",
+    "permalink": "/docker/containerization"
+  },
+  "next": {
+    "title": "Architecture & Tenancy Decision",
+    "permalink": "/capstone-saas/architecture-tenancy"
+  }
+}

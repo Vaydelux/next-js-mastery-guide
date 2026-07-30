@@ -1,0 +1,28 @@
+{
+  "id": "advanced/pagination-filtering",
+  "title": "Pagination Filtering",
+  "description": "This is a comprehensive section of the Next.js Full-Stack Mastery documentation.",
+  "source": "@site/docs/advanced/pagination-filtering.md",
+  "sourceDirName": "advanced",
+  "slug": "/advanced/pagination-filtering",
+  "permalink": "/advanced/pagination-filtering",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/advanced/pagination-filtering.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Pagination Filtering"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Middleware And Auth",
+    "permalink": "/advanced/middleware-and-auth"
+  },
+  "next": {
+    "title": "Caching Strategies",
+    "permalink": "/advanced/caching-strategies"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "nodejs/modules-and-exports",
+  "title": "Modules & Exports",
+  "description": "What is a Module?",
+  "source": "@site/docs/nodejs/modules-and-exports.md",
+  "sourceDirName": "nodejs",
+  "slug": "/nodejs/modules-and-exports",
+  "permalink": "/nodejs/modules-and-exports",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/nodejs/modules-and-exports.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Modules & Exports"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "npm & pnpm Basics",
+    "permalink": "/nodejs/npm-pnpm-basics"
+  },
+  "next": {
+    "title": "Working With Files",
+    "permalink": "/nodejs/working-with-files"
+  }
+}

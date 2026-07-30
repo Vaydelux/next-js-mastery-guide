@@ -1,0 +1,29 @@
+{
+  "id": "mastery/foundations-advanced/advanced-javascript",
+  "title": "Advanced JavaScript Mastery",
+  "description": "Deep dive into JavaScript's advanced concepts and patterns",
+  "source": "@site/docs/mastery/foundations-advanced/advanced-javascript.md",
+  "sourceDirName": "mastery/foundations-advanced",
+  "slug": "/mastery/foundations-advanced/advanced-javascript",
+  "permalink": "/mastery/foundations-advanced/advanced-javascript",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/mastery/foundations-advanced/advanced-javascript.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Advanced JavaScript Mastery",
+    "description": "Deep dive into JavaScript's advanced concepts and patterns"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Mastery: Advanced Full-Stack Development",
+    "permalink": "/mastery/MASTERY_GUIDE"
+  },
+  "next": {
+    "title": "Node.js Advanced Patterns",
+    "permalink": "/mastery/backend-mastery/nodejs-advanced"
+  }
+}

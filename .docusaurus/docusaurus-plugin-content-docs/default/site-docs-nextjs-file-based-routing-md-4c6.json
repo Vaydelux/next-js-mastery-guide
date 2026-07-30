@@ -1,0 +1,28 @@
+{
+  "id": "nextjs/file-based-routing",
+  "title": "File-Based Routing",
+  "description": "How It Works",
+  "source": "@site/docs/nextjs/file-based-routing.md",
+  "sourceDirName": "nextjs",
+  "slug": "/nextjs/file-based-routing",
+  "permalink": "/nextjs/file-based-routing",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/nextjs/file-based-routing.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "File-Based Routing"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "App Router Introduction",
+    "permalink": "/nextjs/app-router-intro"
+  },
+  "next": {
+    "title": "Pages and Layouts",
+    "permalink": "/nextjs/pages-and-layouts"
+  }
+}

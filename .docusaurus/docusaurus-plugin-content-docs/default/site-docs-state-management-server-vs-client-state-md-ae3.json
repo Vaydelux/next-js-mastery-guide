@@ -1,0 +1,29 @@
+{
+  "id": "state-management/server-vs-client-state",
+  "title": "Server vs Client State Boundary",
+  "description": "Understand where state lives and how Server Components change the paradigm",
+  "source": "@site/docs/state-management/server-vs-client-state.md",
+  "sourceDirName": "state-management",
+  "slug": "/state-management/server-vs-client-state",
+  "permalink": "/state-management/server-vs-client-state",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/state-management/server-vs-client-state.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Server vs Client State Boundary",
+    "description": "Understand where state lives and how Server Components change the paradigm"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Client State Stores (Zustand/Jotai)",
+    "permalink": "/state-management/client-state-stores"
+  },
+  "next": {
+    "title": "Form State Management Patterns",
+    "permalink": "/state-management/form-state-management"
+  }
+}

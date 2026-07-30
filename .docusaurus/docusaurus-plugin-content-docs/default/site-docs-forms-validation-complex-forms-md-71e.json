@@ -1,0 +1,29 @@
+{
+  "id": "forms-validation/complex-forms",
+  "title": "Complex Forms & File Uploads",
+  "description": "Multi-step forms, dynamic fields, and file handling",
+  "source": "@site/docs/forms-validation/complex-forms.md",
+  "sourceDirName": "forms-validation",
+  "slug": "/forms-validation/complex-forms",
+  "permalink": "/forms-validation/complex-forms",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/forms-validation/complex-forms.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Complex Forms & File Uploads",
+    "description": "Multi-step forms, dynamic fields, and file handling"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "React Hook Form & Server Actions",
+    "permalink": "/forms-validation/react-hook-form-server-actions"
+  },
+  "next": {
+    "title": "Client State Stores (Zustand/Jotai)",
+    "permalink": "/state-management/client-state-stores"
+  }
+}

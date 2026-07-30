@@ -1,0 +1,29 @@
+{
+  "id": "capstone-saas/deploy-rate-limit",
+  "title": "Deploy & Rate Limit",
+  "description": "End-to-end from code to production with per-tenant rate limiting",
+  "source": "@site/docs/capstone-saas/deploy-rate-limit.md",
+  "sourceDirName": "capstone-saas",
+  "slug": "/capstone-saas/deploy-rate-limit",
+  "permalink": "/capstone-saas/deploy-rate-limit",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/capstone-saas/deploy-rate-limit.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Deploy & Rate Limit",
+    "description": "End-to-end from code to production with per-tenant rate limiting"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Subscription Gating",
+    "permalink": "/capstone-saas/subscription-gating"
+  },
+  "next": {
+    "title": "Database Transactions & ACID",
+    "permalink": "/transactions/acid-transactions"
+  }
+}

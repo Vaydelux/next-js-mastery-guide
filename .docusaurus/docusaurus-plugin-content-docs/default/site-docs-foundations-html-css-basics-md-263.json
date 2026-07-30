@@ -1,0 +1,29 @@
+{
+  "id": "foundations/html-css-basics",
+  "title": "HTML & CSS Basics",
+  "description": "Learn the foundation of web development with HTML and CSS",
+  "source": "@site/docs/foundations/html-css-basics.md",
+  "sourceDirName": "foundations",
+  "slug": "/foundations/html-css-basics",
+  "permalink": "/foundations/html-css-basics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/foundations/html-css-basics.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "HTML & CSS Basics",
+    "description": "Learn the foundation of web development with HTML and CSS"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "🚀 Next.js Full-Stack Mastery: Zero to Mastery",
+    "permalink": "/"
+  },
+  "next": {
+    "title": "JavaScript Essentials",
+    "permalink": "/foundations/javascript-essentials"
+  }
+}

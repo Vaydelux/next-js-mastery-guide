@@ -1,0 +1,28 @@
+{
+  "id": "database-advanced/migrations",
+  "title": "Database Migrations",
+  "description": "Safely evolve your database schema over time.",
+  "source": "@site/docs/database-advanced/migrations.md",
+  "sourceDirName": "database-advanced",
+  "slug": "/database-advanced/migrations",
+  "permalink": "/database-advanced/migrations",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/database-advanced/migrations.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Database Migrations"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "WebSockets & Real-Time Features",
+    "permalink": "/realtime/websockets"
+  },
+  "next": {
+    "title": "Security Best Practices",
+    "permalink": "/security/security-guide"
+  }
+}

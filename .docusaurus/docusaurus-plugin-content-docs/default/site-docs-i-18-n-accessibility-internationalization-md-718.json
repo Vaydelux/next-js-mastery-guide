@@ -1,0 +1,29 @@
+{
+  "id": "i18n-accessibility/internationalization",
+  "title": "Internationalization (i18n)",
+  "description": "Support multiple languages and locales with next-intl",
+  "source": "@site/docs/i18n-accessibility/internationalization.md",
+  "sourceDirName": "i18n-accessibility",
+  "slug": "/i18n-accessibility/internationalization",
+  "permalink": "/i18n-accessibility/internationalization",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/i18n-accessibility/internationalization.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Internationalization (i18n)",
+    "description": "Support multiple languages and locales with next-intl"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Feature Flags & Gradual Rollout",
+    "permalink": "/analytics-flags/feature-flags"
+  },
+  "next": {
+    "title": "Web Accessibility (a11y)",
+    "permalink": "/i18n-accessibility/accessibility"
+  }
+}

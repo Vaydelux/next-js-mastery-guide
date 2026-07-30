@@ -1,0 +1,28 @@
+{
+  "id": "nodejs/setting-up-nodejs",
+  "title": "Setting Up Node.js",
+  "description": "Let's install Node.js and get your environment ready for development!",
+  "source": "@site/docs/nodejs/setting-up-nodejs.md",
+  "sourceDirName": "nodejs",
+  "slug": "/nodejs/setting-up-nodejs",
+  "permalink": "/nodejs/setting-up-nodejs",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/nodejs/setting-up-nodejs.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Setting Up Node.js"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "What is Node.js?",
+    "permalink": "/nodejs/what-is-nodejs"
+  },
+  "next": {
+    "title": "npm & pnpm Basics",
+    "permalink": "/nodejs/npm-pnpm-basics"
+  }
+}

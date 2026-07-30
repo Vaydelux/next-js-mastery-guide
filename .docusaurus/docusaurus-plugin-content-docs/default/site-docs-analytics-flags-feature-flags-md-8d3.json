@@ -1,0 +1,29 @@
+{
+  "id": "analytics-flags/feature-flags",
+  "title": "Feature Flags & Gradual Rollout",
+  "description": "Decouple deployments from releases with flags - independent of subscription gating",
+  "source": "@site/docs/analytics-flags/feature-flags.md",
+  "sourceDirName": "analytics-flags",
+  "slug": "/analytics-flags/feature-flags",
+  "permalink": "/analytics-flags/feature-flags",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/analytics-flags/feature-flags.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Feature Flags & Gradual Rollout",
+    "description": "Decouple deployments from releases with flags - independent of subscription gating"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Product Analytics Fundamentals",
+    "permalink": "/analytics-flags/product-analytics"
+  },
+  "next": {
+    "title": "Internationalization (i18n)",
+    "permalink": "/i18n-accessibility/internationalization"
+  }
+}

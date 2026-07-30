@@ -1,0 +1,29 @@
+{
+  "id": "i18n-accessibility/rtl-languages",
+  "title": "RTL Languages & Cultural Localization",
+  "description": "Support right-to-left languages and cultural adaptation",
+  "source": "@site/docs/i18n-accessibility/rtl-languages.md",
+  "sourceDirName": "i18n-accessibility",
+  "slug": "/i18n-accessibility/rtl-languages",
+  "permalink": "/i18n-accessibility/rtl-languages",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/i18n-accessibility/rtl-languages.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "RTL Languages & Cultural Localization",
+    "description": "Support right-to-left languages and cultural adaptation"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Web Accessibility (a11y)",
+    "permalink": "/i18n-accessibility/accessibility"
+  },
+  "next": {
+    "title": "Webhook Fundamentals",
+    "permalink": "/webhooks/webhook-fundamentals"
+  }
+}

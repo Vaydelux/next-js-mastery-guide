@@ -1,0 +1,28 @@
+{
+  "id": "typescript/interfaces-types",
+  "title": "Interfaces & Type Aliases",
+  "description": "Interfaces",
+  "source": "@site/docs/typescript/interfaces-types.md",
+  "sourceDirName": "typescript",
+  "slug": "/typescript/interfaces-types",
+  "permalink": "/typescript/interfaces-types",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/typescript/interfaces-types.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Interfaces & Type Aliases"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Functions with Types",
+    "permalink": "/typescript/functions-types"
+  },
+  "next": {
+    "title": "SQL Introduction",
+    "permalink": "/sql/sql-introduction"
+  }
+}

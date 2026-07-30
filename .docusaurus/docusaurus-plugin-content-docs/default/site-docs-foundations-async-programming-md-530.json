@@ -1,0 +1,29 @@
+{
+  "id": "foundations/async-programming",
+  "title": "Asynchronous Programming",
+  "description": "Master async/await, promises, and callbacks",
+  "source": "@site/docs/foundations/async-programming.md",
+  "sourceDirName": "foundations",
+  "slug": "/foundations/async-programming",
+  "permalink": "/foundations/async-programming",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/foundations/async-programming.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Asynchronous Programming",
+    "description": "Master async/await, promises, and callbacks"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "JavaScript Essentials",
+    "permalink": "/foundations/javascript-essentials"
+  },
+  "next": {
+    "title": "APIs & HTTP Fundamentals",
+    "permalink": "/foundations/apis-and-http"
+  }
+}

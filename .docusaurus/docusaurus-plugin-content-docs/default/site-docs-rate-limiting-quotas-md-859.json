@@ -1,0 +1,28 @@
+{
+  "id": "rate-limiting/quotas",
+  "title": "Rate Limiting & API Quotas",
+  "description": "Protect your application from abuse.",
+  "source": "@site/docs/rate-limiting/quotas.md",
+  "sourceDirName": "rate-limiting",
+  "slug": "/rate-limiting/quotas",
+  "permalink": "/rate-limiting/quotas",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/rate-limiting/quotas.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Rate Limiting & API Quotas"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Scaling & High Availability",
+    "permalink": "/scaling/high-availability"
+  },
+  "next": {
+    "title": "Deployment on Vercel",
+    "permalink": "/deployment/vercel-deployment"
+  }
+}

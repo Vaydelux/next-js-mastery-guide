@@ -1,0 +1,29 @@
+{
+  "id": "webhooks/retry-backoff",
+  "title": "Implementing Retry & Backoff Logic",
+  "description": "Build reliable webhook handling with exponential backoff",
+  "source": "@site/docs/webhooks/retry-backoff.md",
+  "sourceDirName": "webhooks",
+  "slug": "/webhooks/retry-backoff",
+  "permalink": "/webhooks/retry-backoff",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/webhooks/retry-backoff.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Implementing Retry & Backoff Logic",
+    "description": "Build reliable webhook handling with exponential backoff"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Webhook Fundamentals",
+    "permalink": "/webhooks/webhook-fundamentals"
+  },
+  "next": {
+    "title": "Webhook Security Best Practices",
+    "permalink": "/webhooks/webhook-security"
+  }
+}

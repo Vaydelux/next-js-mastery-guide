@@ -1,0 +1,28 @@
+{
+  "id": "advanced/deployment-guide",
+  "title": "Deployment Guide",
+  "description": "This is a comprehensive section of the Next.js Full-Stack Mastery documentation.",
+  "source": "@site/docs/advanced/deployment-guide.md",
+  "sourceDirName": "advanced",
+  "slug": "/advanced/deployment-guide",
+  "permalink": "/advanced/deployment-guide",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/advanced/deployment-guide.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Deployment Guide"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Security Practices",
+    "permalink": "/advanced/security-practices"
+  },
+  "next": {
+    "title": "Folder Structure Checklist",
+    "permalink": "/reference/folder-structure-checklist"
+  }
+}

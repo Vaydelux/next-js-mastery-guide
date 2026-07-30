@@ -1,0 +1,28 @@
+{
+  "id": "queues/background-jobs",
+  "title": "Background Jobs & Message Queues",
+  "description": "Process heavy tasks asynchronously without blocking user requests.",
+  "source": "@site/docs/queues/background-jobs.md",
+  "sourceDirName": "queues",
+  "slug": "/queues/background-jobs",
+  "permalink": "/queues/background-jobs",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/queues/background-jobs.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Background Jobs & Message Queues"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Error Handling & Error Boundaries",
+    "permalink": "/error-handling/error-boundaries"
+  },
+  "next": {
+    "title": "Caching Strategies",
+    "permalink": "/caching/caching-strategies"
+  }
+}

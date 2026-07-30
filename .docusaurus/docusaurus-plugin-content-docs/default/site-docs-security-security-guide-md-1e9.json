@@ -1,0 +1,28 @@
+{
+  "id": "security/security-guide",
+  "title": "Security Best Practices",
+  "description": "Build secure applications that protect user data.",
+  "source": "@site/docs/security/security-guide.md",
+  "sourceDirName": "security",
+  "slug": "/security/security-guide",
+  "permalink": "/security/security-guide",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/security/security-guide.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Security Best Practices"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Database Migrations",
+    "permalink": "/database-advanced/migrations"
+  },
+  "next": {
+    "title": "REST API Design",
+    "permalink": "/api-design/rest-api"
+  }
+}

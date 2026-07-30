@@ -1,0 +1,28 @@
+{
+  "id": "file-uploads/image-uploads",
+  "title": "File Upload & Image Handling",
+  "description": "Handle file uploads securely and efficiently.",
+  "source": "@site/docs/file-uploads/image-uploads.md",
+  "sourceDirName": "file-uploads",
+  "slug": "/file-uploads/image-uploads",
+  "permalink": "/file-uploads/image-uploads",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/file-uploads/image-uploads.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "File Upload & Image Handling"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "REST API Design",
+    "permalink": "/api-design/rest-api"
+  },
+  "next": {
+    "title": "Authentication with NextAuth.js",
+    "permalink": "/authentication/nextauth"
+  }
+}

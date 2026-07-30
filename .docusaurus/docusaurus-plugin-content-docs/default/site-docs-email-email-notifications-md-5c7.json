@@ -1,0 +1,28 @@
+{
+  "id": "email/email-notifications",
+  "title": "Email & Notifications",
+  "description": "Send emails and push notifications to users.",
+  "source": "@site/docs/email/email-notifications.md",
+  "sourceDirName": "email",
+  "slug": "/email/email-notifications",
+  "permalink": "/email/email-notifications",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/email/email-notifications.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Email & Notifications"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Full-Text Search Implementation",
+    "permalink": "/search/full-text-search"
+  },
+  "next": {
+    "title": "Scaling & High Availability",
+    "permalink": "/scaling/high-availability"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "advanced/security-practices",
+  "title": "Security Practices",
+  "description": "This is a comprehensive section of the Next.js Full-Stack Mastery documentation.",
+  "source": "@site/docs/advanced/security-practices.md",
+  "sourceDirName": "advanced",
+  "slug": "/advanced/security-practices",
+  "permalink": "/advanced/security-practices",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/advanced/security-practices.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Security Practices"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Api Best Practices",
+    "permalink": "/advanced/api-best-practices"
+  },
+  "next": {
+    "title": "Deployment Guide",
+    "permalink": "/advanced/deployment-guide"
+  }
+}

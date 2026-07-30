@@ -1,0 +1,28 @@
+{
+  "id": "scaling/high-availability",
+  "title": "Scaling & High Availability",
+  "description": "Design applications that scale to millions of users.",
+  "source": "@site/docs/scaling/high-availability.md",
+  "sourceDirName": "scaling",
+  "slug": "/scaling/high-availability",
+  "permalink": "/scaling/high-availability",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/scaling/high-availability.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Scaling & High Availability"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Email & Notifications",
+    "permalink": "/email/email-notifications"
+  },
+  "next": {
+    "title": "Rate Limiting & API Quotas",
+    "permalink": "/rate-limiting/quotas"
+  }
+}

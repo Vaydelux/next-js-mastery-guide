@@ -1,0 +1,28 @@
+{
+  "id": "blog-crud/delete-operation",
+  "title": "Delete Operation (DELETE)",
+  "description": "The Delete operation allows users to remove posts.",
+  "source": "@site/docs/blog-crud/delete-operation.md",
+  "sourceDirName": "blog-crud",
+  "slug": "/blog-crud/delete-operation",
+  "permalink": "/blog-crud/delete-operation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/blog-crud/delete-operation.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 8,
+  "frontMatter": {
+    "sidebar_position": 8,
+    "title": "Delete Operation (DELETE)"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Update Operation (PUT)",
+    "permalink": "/blog-crud/update-operation"
+  },
+  "next": {
+    "title": "Error Handling & Edge Cases",
+    "permalink": "/blog-crud/error-handling"
+  }
+}

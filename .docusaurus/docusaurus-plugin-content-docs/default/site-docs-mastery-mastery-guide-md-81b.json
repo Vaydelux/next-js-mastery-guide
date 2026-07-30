@@ -1,0 +1,27 @@
+{
+  "id": "mastery/MASTERY_GUIDE",
+  "title": "Mastery: Advanced Full-Stack Development",
+  "description": "Welcome to the Mastery tier of this comprehensive course. Here you'll master production-grade patterns, advanced architectures, and enterprise-scale development.",
+  "source": "@site/docs/mastery/MASTERY_GUIDE.md",
+  "sourceDirName": "mastery",
+  "slug": "/mastery/MASTERY_GUIDE",
+  "permalink": "/mastery/MASTERY_GUIDE",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/mastery/MASTERY_GUIDE.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "sidebar_position": 0
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Deployment on Vercel",
+    "permalink": "/deployment/vercel-deployment"
+  },
+  "next": {
+    "title": "Advanced JavaScript Mastery",
+    "permalink": "/mastery/foundations-advanced/advanced-javascript"
+  }
+}

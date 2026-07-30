@@ -1,0 +1,21 @@
+{
+  "id": "nextjs-basics",
+  "title": "Next.js Basics (Quick Start)",
+  "description": "Essential Next.js patterns for full-stack apps — direct link to comprehensive guide",
+  "source": "@site/docs/nextjs-basics.md",
+  "sourceDirName": ".",
+  "slug": "/nextjs-basics",
+  "permalink": "/nextjs-basics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/nextjs-basics.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "id": "nextjs-basics",
+    "title": "Next.js Basics (Quick Start)",
+    "description": "Essential Next.js patterns for full-stack apps — direct link to comprehensive guide",
+    "sidebar_position": 0
+  }
+}

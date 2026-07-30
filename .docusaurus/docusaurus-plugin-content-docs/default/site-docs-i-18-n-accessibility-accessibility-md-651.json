@@ -1,0 +1,29 @@
+{
+  "id": "i18n-accessibility/accessibility",
+  "title": "Web Accessibility (a11y)",
+  "description": "Build accessible applications with semantic HTML and ARIA",
+  "source": "@site/docs/i18n-accessibility/accessibility.md",
+  "sourceDirName": "i18n-accessibility",
+  "slug": "/i18n-accessibility/accessibility",
+  "permalink": "/i18n-accessibility/accessibility",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/i18n-accessibility/accessibility.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Web Accessibility (a11y)",
+    "description": "Build accessible applications with semantic HTML and ARIA"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Internationalization (i18n)",
+    "permalink": "/i18n-accessibility/internationalization"
+  },
+  "next": {
+    "title": "RTL Languages & Cultural Localization",
+    "permalink": "/i18n-accessibility/rtl-languages"
+  }
+}

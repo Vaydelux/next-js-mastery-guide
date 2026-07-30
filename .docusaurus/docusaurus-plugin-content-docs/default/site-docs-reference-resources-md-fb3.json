@@ -1,0 +1,24 @@
+{
+  "id": "reference/resources",
+  "title": "Coming Soon",
+  "description": "This section is currently being written. Please check back soon for comprehensive coverage!",
+  "source": "@site/docs/reference/resources.md",
+  "sourceDirName": "reference",
+  "slug": "/reference/resources",
+  "permalink": "/reference/resources",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/reference/resources.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Coming Soon"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Coming Soon",
+    "permalink": "/reference/troubleshooting"
+  }
+}

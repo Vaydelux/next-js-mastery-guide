@@ -1,0 +1,28 @@
+{
+  "id": "typescript/basic-types",
+  "title": "Basic Types",
+  "description": "Primitive Types",
+  "source": "@site/docs/typescript/basic-types.md",
+  "sourceDirName": "typescript",
+  "slug": "/typescript/basic-types",
+  "permalink": "/typescript/basic-types",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/typescript/basic-types.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Basic Types"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Why TypeScript?",
+    "permalink": "/typescript/why-typescript"
+  },
+  "next": {
+    "title": "Functions with Types",
+    "permalink": "/typescript/functions-types"
+  }
+}

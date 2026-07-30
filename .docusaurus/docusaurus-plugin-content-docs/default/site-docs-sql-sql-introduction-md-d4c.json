@@ -1,0 +1,28 @@
+{
+  "id": "sql/sql-introduction",
+  "title": "SQL Introduction",
+  "description": "SQL (Structured Query Language) is the language for working with databases. Every modern application stores and retrieves data using SQL.",
+  "source": "@site/docs/sql/sql-introduction.md",
+  "sourceDirName": "sql",
+  "slug": "/sql/sql-introduction",
+  "permalink": "/sql/sql-introduction",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/sql/sql-introduction.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "SQL Introduction"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Interfaces & Type Aliases",
+    "permalink": "/typescript/interfaces-types"
+  },
+  "next": {
+    "title": "Database Setup & Configuration",
+    "permalink": "/sql/database-setup"
+  }
+}

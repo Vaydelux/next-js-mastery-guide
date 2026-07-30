@@ -1,0 +1,28 @@
+{
+  "id": "error-handling/error-boundaries",
+  "title": "Error Handling & Error Boundaries",
+  "description": "Build resilient applications that handle failures gracefully.",
+  "source": "@site/docs/error-handling/error-boundaries.md",
+  "sourceDirName": "error-handling",
+  "slug": "/error-handling/error-boundaries",
+  "permalink": "/error-handling/error-boundaries",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/error-handling/error-boundaries.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Error Handling & Error Boundaries"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Webhook Security Best Practices",
+    "permalink": "/webhooks/webhook-security"
+  },
+  "next": {
+    "title": "Error Handling & Error Boundaries",
+    "permalink": "/error-handling/error-boundaries"
+  }
+}

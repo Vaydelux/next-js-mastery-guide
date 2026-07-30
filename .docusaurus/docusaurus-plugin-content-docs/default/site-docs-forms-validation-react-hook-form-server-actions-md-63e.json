@@ -1,0 +1,29 @@
+{
+  "id": "forms-validation/react-hook-form-server-actions",
+  "title": "React Hook Form & Server Actions",
+  "description": "Handle form submission with Server Actions and progressive enhancement",
+  "source": "@site/docs/forms-validation/react-hook-form-server-actions.md",
+  "sourceDirName": "forms-validation",
+  "slug": "/forms-validation/react-hook-form-server-actions",
+  "permalink": "/forms-validation/react-hook-form-server-actions",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/forms-validation/react-hook-form-server-actions.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "React Hook Form & Server Actions",
+    "description": "Handle form submission with Server Actions and progressive enhancement"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Schema-First Validation with Zod",
+    "permalink": "/forms-validation/schema-validation"
+  },
+  "next": {
+    "title": "Complex Forms & File Uploads",
+    "permalink": "/forms-validation/complex-forms"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "webhooks/webhook-fundamentals",
+  "title": "Webhook Fundamentals",
+  "description": "Understand webhooks, signature verification, and common patterns",
+  "source": "@site/docs/webhooks/webhook-fundamentals.md",
+  "sourceDirName": "webhooks",
+  "slug": "/webhooks/webhook-fundamentals",
+  "permalink": "/webhooks/webhook-fundamentals",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/webhooks/webhook-fundamentals.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Webhook Fundamentals",
+    "description": "Understand webhooks, signature verification, and common patterns"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "RTL Languages & Cultural Localization",
+    "permalink": "/i18n-accessibility/rtl-languages"
+  },
+  "next": {
+    "title": "Implementing Retry & Backoff Logic",
+    "permalink": "/webhooks/retry-backoff"
+  }
+}

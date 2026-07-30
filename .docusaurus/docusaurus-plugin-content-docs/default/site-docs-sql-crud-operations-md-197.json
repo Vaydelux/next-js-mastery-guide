@@ -1,0 +1,28 @@
+{
+  "id": "sql/crud-operations",
+  "title": "CRUD Operations",
+  "description": "CRUD = Create, Read, Update, Delete. The four basic operations.",
+  "source": "@site/docs/sql/crud-operations.md",
+  "sourceDirName": "sql",
+  "slug": "/sql/crud-operations",
+  "permalink": "/sql/crud-operations",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/sql/crud-operations.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "CRUD Operations"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "SQL Fundamentals",
+    "permalink": "/sql/sql-fundamentals"
+  },
+  "next": {
+    "title": "Advanced Queries",
+    "permalink": "/sql/advanced-queries"
+  }
+}

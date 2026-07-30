@@ -1,0 +1,28 @@
+{
+  "id": "nodejs/working-with-files",
+  "title": "Working With Files",
+  "description": "This is a comprehensive section of the Next.js Full-Stack Mastery documentation.",
+  "source": "@site/docs/nodejs/working-with-files.md",
+  "sourceDirName": "nodejs",
+  "slug": "/nodejs/working-with-files",
+  "permalink": "/nodejs/working-with-files",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/nodejs/working-with-files.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Working With Files"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Modules & Exports",
+    "permalink": "/nodejs/modules-and-exports"
+  },
+  "next": {
+    "title": "Node Server Basics",
+    "permalink": "/nodejs/node-server-basics"
+  }
+}

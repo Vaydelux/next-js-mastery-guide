@@ -1,0 +1,28 @@
+{
+  "id": "reference/folder-structure-checklist",
+  "title": "Folder Structure Checklist",
+  "description": "Use this checklist to ensure your project is properly organized.",
+  "source": "@site/docs/reference/folder-structure-checklist.md",
+  "sourceDirName": "reference",
+  "slug": "/reference/folder-structure-checklist",
+  "permalink": "/reference/folder-structure-checklist",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/reference/folder-structure-checklist.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Folder Structure Checklist"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Deployment Guide",
+    "permalink": "/advanced/deployment-guide"
+  },
+  "next": {
+    "title": "Common Patterns",
+    "permalink": "/reference/common-patterns"
+  }
+}

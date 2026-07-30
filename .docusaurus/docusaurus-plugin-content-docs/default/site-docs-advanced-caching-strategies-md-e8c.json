@@ -1,0 +1,28 @@
+{
+  "id": "advanced/caching-strategies",
+  "title": "Caching Strategies",
+  "description": "This is a comprehensive section of the Next.js Full-Stack Mastery documentation.",
+  "source": "@site/docs/advanced/caching-strategies.md",
+  "sourceDirName": "advanced",
+  "slug": "/advanced/caching-strategies",
+  "permalink": "/advanced/caching-strategies",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/advanced/caching-strategies.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Caching Strategies"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Pagination Filtering",
+    "permalink": "/advanced/pagination-filtering"
+  },
+  "next": {
+    "title": "Api Best Practices",
+    "permalink": "/advanced/api-best-practices"
+  }
+}

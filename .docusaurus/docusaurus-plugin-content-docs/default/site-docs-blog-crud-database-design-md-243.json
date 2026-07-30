@@ -1,0 +1,28 @@
+{
+  "id": "blog-crud/database-design",
+  "title": "Database Design",
+  "description": "Before writing any code, we need to design our database schema. This defines how data is organized and related.",
+  "source": "@site/docs/blog-crud/database-design.md",
+  "sourceDirName": "blog-crud",
+  "slug": "/blog-crud/database-design",
+  "permalink": "/blog-crud/database-design",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/blog-crud/database-design.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Database Design"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Project Setup",
+    "permalink": "/blog-crud/project-setup"
+  },
+  "next": {
+    "title": "Folder Structure & Organization",
+    "permalink": "/blog-crud/folder-structure"
+  }
+}

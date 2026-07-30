@@ -1,0 +1,29 @@
+{
+  "id": "state-management/client-state-stores",
+  "title": "Client State Stores (Zustand/Jotai)",
+  "description": "Lightweight state management with Zustand and Jotai for client-side state",
+  "source": "@site/docs/state-management/client-state-stores.md",
+  "sourceDirName": "state-management",
+  "slug": "/state-management/client-state-stores",
+  "permalink": "/state-management/client-state-stores",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/state-management/client-state-stores.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Client State Stores (Zustand/Jotai)",
+    "description": "Lightweight state management with Zustand and Jotai for client-side state"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Complex Forms & File Uploads",
+    "permalink": "/forms-validation/complex-forms"
+  },
+  "next": {
+    "title": "Server vs Client State Boundary",
+    "permalink": "/state-management/server-vs-client-state"
+  }
+}

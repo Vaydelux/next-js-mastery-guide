@@ -1,0 +1,28 @@
+{
+  "id": "nextjs/app-router-intro",
+  "title": "App Router Introduction",
+  "description": "The App Router is Next.js's file-based routing system using the app/ directory.",
+  "source": "@site/docs/nextjs/app-router-intro.md",
+  "sourceDirName": "nextjs",
+  "slug": "/nextjs/app-router-intro",
+  "permalink": "/nextjs/app-router-intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/nextjs/app-router-intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "App Router Introduction"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "What is Next.js?",
+    "permalink": "/nextjs/what-is-nextjs"
+  },
+  "next": {
+    "title": "File-Based Routing",
+    "permalink": "/nextjs/file-based-routing"
+  }
+}

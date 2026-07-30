@@ -1,0 +1,28 @@
+{
+  "id": "sql/advanced-queries",
+  "title": "Advanced Queries",
+  "description": "This is a comprehensive section of the Next.js Full-Stack Mastery documentation.",
+  "source": "@site/docs/sql/advanced-queries.md",
+  "sourceDirName": "sql",
+  "slug": "/sql/advanced-queries",
+  "permalink": "/sql/advanced-queries",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/sql/advanced-queries.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Advanced Queries"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "CRUD Operations",
+    "permalink": "/sql/crud-operations"
+  },
+  "next": {
+    "title": "Relationships & Joins",
+    "permalink": "/sql/relationships-and-joins"
+  }
+}

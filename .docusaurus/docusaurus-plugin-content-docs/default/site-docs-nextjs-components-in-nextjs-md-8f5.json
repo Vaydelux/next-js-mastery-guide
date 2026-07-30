@@ -1,0 +1,28 @@
+{
+  "id": "nextjs/components-in-nextjs",
+  "title": "Components in Next.js",
+  "description": "Server Components",
+  "source": "@site/docs/nextjs/components-in-nextjs.md",
+  "sourceDirName": "nextjs",
+  "slug": "/nextjs/components-in-nextjs",
+  "permalink": "/nextjs/components-in-nextjs",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/nextjs/components-in-nextjs.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "Components in Next.js"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Pages and Layouts",
+    "permalink": "/nextjs/pages-and-layouts"
+  },
+  "next": {
+    "title": "Styling Approaches",
+    "permalink": "/nextjs/styling-approaches"
+  }
+}

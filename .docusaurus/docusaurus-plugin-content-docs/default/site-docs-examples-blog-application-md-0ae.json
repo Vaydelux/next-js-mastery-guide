@@ -1,0 +1,24 @@
+{
+  "id": "examples/blog-application",
+  "title": "Blog Application",
+  "description": "This is a comprehensive section of the Next.js Full-Stack Mastery documentation.",
+  "source": "@site/docs/examples/blog-application.md",
+  "sourceDirName": "examples",
+  "slug": "/examples/blog-application",
+  "permalink": "/examples/blog-application",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/examples/blog-application.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Blog Application"
+  },
+  "sidebar": "examplesSidebar",
+  "next": {
+    "title": "Todo Application",
+    "permalink": "/examples/todo-application"
+  }
+}

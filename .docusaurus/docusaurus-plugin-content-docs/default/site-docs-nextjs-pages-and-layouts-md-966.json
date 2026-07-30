@@ -1,0 +1,28 @@
+{
+  "id": "nextjs/pages-and-layouts",
+  "title": "Pages and Layouts",
+  "description": "Page Component",
+  "source": "@site/docs/nextjs/pages-and-layouts.md",
+  "sourceDirName": "nextjs",
+  "slug": "/nextjs/pages-and-layouts",
+  "permalink": "/nextjs/pages-and-layouts",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/nextjs/pages-and-layouts.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Pages and Layouts"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "File-Based Routing",
+    "permalink": "/nextjs/file-based-routing"
+  },
+  "next": {
+    "title": "Components in Next.js",
+    "permalink": "/nextjs/components-in-nextjs"
+  }
+}

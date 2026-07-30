@@ -1,0 +1,29 @@
+{
+  "id": "blog-crud/introduction",
+  "title": "Blog CRUD Masterclass",
+  "description": "Build a complete blog application with Next.js and PostgreSQL",
+  "source": "@site/docs/blog-crud/introduction.md",
+  "sourceDirName": "blog-crud",
+  "slug": "/blog-crud/introduction",
+  "permalink": "/blog-crud/introduction",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/blog-crud/introduction.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Blog CRUD Masterclass",
+    "description": "Build a complete blog application with Next.js and PostgreSQL"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Indexing Performance",
+    "permalink": "/sql/indexing-performance"
+  },
+  "next": {
+    "title": "Project Setup",
+    "permalink": "/blog-crud/project-setup"
+  }
+}

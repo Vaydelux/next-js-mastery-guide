@@ -1,0 +1,29 @@
+{
+  "id": "capstone-saas/architecture-tenancy",
+  "title": "Architecture & Tenancy Decision",
+  "description": "Multi-tenant SaaS architecture - picking the right isolation strategy",
+  "source": "@site/docs/capstone-saas/architecture-tenancy.md",
+  "sourceDirName": "capstone-saas",
+  "slug": "/capstone-saas/architecture-tenancy",
+  "permalink": "/capstone-saas/architecture-tenancy",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fullstack-docs/nextjs-mastery/tree/main/docs/capstone-saas/architecture-tenancy.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Architecture & Tenancy Decision",
+    "description": "Multi-tenant SaaS architecture - picking the right isolation strategy"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "CI/CD with GitHub Actions",
+    "permalink": "/ci-cd/github-actions"
+  },
+  "next": {
+    "title": "Schema & RLS Implementation",
+    "permalink": "/capstone-saas/rls-implementation"
+  }
+}
